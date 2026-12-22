@@ -1,0 +1,60 @@
+{"question": "What percentage do I need in intermediate to apply?", "doc": "admissions.md", "evidence": "at least 60% marks in intermediate"}
+{"question": "I did A-Levels, which certificate is required?", "doc": "admissions.md", "evidence": "IBCC equivalence certificate"}
+{"question": "My final result is not announced yet, may I still apply?", "doc": "admissions.md", "evidence": "apply with a hope certificate"}
+{"question": "Are marks deducted for wrong answers in the entry test?", "doc": "admissions.md", "evidence": "no negative marking"}
+{"question": "How is merit calculated?", "doc": "admissions.md", "evidence": "test score counts for 50% of the merit"}
+{"question": "How many photos should I bring for admission?", "doc": "admissions.md", "evidence": "six passport size photographs"}
+{"question": "How much money is returned if I leave on the 10th day?", "doc": "admissions.md", "evidence": "from the 8th to the 15th day it is 50%"}
+{"question": "Do I get the admission fee back?", "doc": "admissions.md", "evidence": "admission fee is never refunded"}
+{"question": "Which bank accepts the semester fee?", "doc": "fees.md", "evidence": "any HBL branch"}
+{"question": "What is the fine for paying the fee after the deadline?", "doc": "fees.md", "evidence": "late fee of Rs 200 per day"}
+{"question": "Can I pay the fee in two parts?", "doc": "fees.md", "evidence": "split the semester fee into two installments"}
+{"question": "What GPA is needed for a scholarship?", "doc": "fees.md", "evidence": "semester GPA of 3.7 or higher"}
+{"question": "What does the batch topper receive?", "doc": "fees.md", "evidence": "top student of each batch gets a 100% waiver"}
+{"question": "My family is poor, is there financial help?", "doc": "fees.md", "evidence": "need based fund covers up to half of the tuition"}
+{"question": "Is there a discount when my brother also studies here?", "doc": "fees.md", "evidence": "younger ones get 15% off"}
+{"question": "What happens if my attendance is 70 percent?", "doc": "exams.md", "evidence": "less than 75% attendance"}
+{"question": "Is a medical certificate accepted for absences?", "doc": "exams.md", "evidence": "certificate from a registered doctor"}
+{"question": "How much weight does the midterm have?", "doc": "exams.md", "evidence": "the midterm for 30%"}
+{"question": "What are the passing marks?", "doc": "exams.md", "evidence": "the pass mark is 50"}
+{"question": "How many marks for an A grade?", "doc": "exams.md", "evidence": "grade of A needs 85 marks"}
+{"question": "I think my paper was marked wrong, what can I do?", "doc": "exams.md", "evidence": "ask for rechecking within seven days"}
+{"question": "What does rechecking cost?", "doc": "exams.md", "evidence": "Rs 500 per paper"}
+{"question": "I was in hospital during the midterm, can I take it again?", "doc": "exams.md", "evidence": "makeup midterm is only possible"}
+{"question": "What is the punishment for using a phone in the exam?", "doc": "exams.md", "evidence": "leads to cancellation of the paper"}
+{"question": "Which grades can be improved by repeating the course?", "doc": "exams.md", "evidence": "grade of C or lower can be repeated"}
+{"question": "How many roommates do first year students have?", "doc": "hostel.md", "evidence": "share a room with two others"}
+{"question": "How much extra is a single room?", "doc": "hostel.md", "evidence": "Rs 12,000 more per semester"}
+{"question": "When does the hostel gate close at the weekend?", "doc": "hostel.md", "evidence": "Fridays and Saturdays at 11 pm"}
+{"question": "Whom do I ask for permission to return late at night?", "doc": "hostel.md", "evidence": "written permission from the warden"}
+{"question": "What time is dinner?", "doc": "hostel.md", "evidence": "dinner from 7 to 9 pm"}
+{"question": "Can I stop the mess bill while I am at home?", "doc": "hostel.md", "evidence": "mess charges paused"}
+{"question": "Am I allowed to use a heater in my room?", "doc": "hostel.md", "evidence": "Electric heaters, irons and cooking plates are not allowed"}
+{"question": "When can my parents visit me?", "doc": "hostel.md", "evidence": "between 4 and 7 pm"}
+{"question": "How do I get my hostel deposit back when moving out?", "doc": "hostel.md", "evidence": "inform the warden 30 days earlier"}
+{"question": "Is the library open on Sunday?", "doc": "library.md", "evidence": "closed on Sundays"}
+{"question": "How late can I study in the library during exams?", "doc": "library.md", "evidence": "stays open until midnight"}
+{"question": "How many books can a BS student borrow?", "doc": "library.md", "evidence": "borrow four books for 14 days"}
+{"question": "What is the fine for returning a book late?", "doc": "library.md", "evidence": "Rs 10 per day"}
+{"question": "I lost a library book, what now?", "doc": "library.md", "evidence": "replaced with the same edition"}
+{"question": "Can I take an old FYP report home?", "doc": "library.md", "evidence": "can only be read inside the library"}
+{"question": "How do I open IEEE papers from home?", "doc": "library.md", "evidence": "connect to the VPN first"}
+{"question": "What is my first portal password?", "doc": "it-services.md", "evidence": "CNIC number without dashes"}
+{"question": "I forgot my password and have a new phone number", "doc": "it-services.md", "evidence": "visit the IT helpdesk in Block C, room 12"}
+{"question": "How many devices can I connect to the Wi-Fi?", "doc": "it-services.md", "evidence": "register two devices"}
+{"question": "Is MATLAB free for students?", "doc": "it-services.md", "evidence": "MATLAB and JetBrains IDEs are free"}
+{"question": "Do files stay on the lab computers?", "doc": "it-services.md", "evidence": "Computers are wiped every night"}
+{"question": "How many students can be in an FYP group?", "doc": "fyp.md", "evidence": "group of two or three students"}
+{"question": "How many credit hours before I can start the final project?", "doc": "fyp.md", "evidence": "passed 90 credit hours"}
+{"question": "How often must we meet the supervisor?", "doc": "fyp.md", "evidence": "at least once every two weeks"}
+{"question": "What is the allowed plagiarism percentage?", "doc": "fyp.md", "evidence": "similarity index must stay below 19%"}
+{"question": "Which font is used in the report?", "doc": "fyp.md", "evidence": "Times New Roman 12"}
+{"question": "Can we switch to another FYP idea?", "doc": "fyp.md", "evidence": "topic can be changed once"}
+{"question": "When does the last bus go home?", "doc": "transport.md", "evidence": "last one goes back at 5:30 pm"}
+{"question": "What is the price of the bus pass?", "doc": "transport.md", "evidence": "semester pass costs Rs 22,000"}
+{"question": "Where can I leave my car?", "doc": "transport.md", "evidence": "cars in Lot B"}
+{"question": "My bike was locked by security, how do I get it back?", "doc": "transport.md", "evidence": "pays Rs 1,000 to get them released"}
+{"question": "Is there a bus after an evening exam?", "doc": "transport.md", "evidence": "extra bus leaves the campus at 7:30 pm"}
+{"question": "Which fines are charged per day?", "doc": "", "evidence": ["late fee of Rs 200 per day", "Rs 10 per day"]}
+{"question": "What needs the approval of the warden?", "doc": "hostel.md", "evidence": ["written permission from the warden", "inform the warden 30 days earlier"]}
+{"question": "What happens to students caught cheating once and twice?", "doc": "exams.md", "evidence": ["punished with an F in the course", "disciplinary committee"]}
